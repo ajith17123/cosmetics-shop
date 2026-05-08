@@ -1,0 +1,106 @@
+.auth-card {
+    background-color: #fff9fb;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+.auth-body {
+    background: #ffffff;
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 40px;
+    border-radius: 20px;
+}
+.btn-a {
+    background-color: #ff4d94 !important;
+    color: #fff !important;
+    border-bottom: 3px solid #d43d7a;
+    font-weight: 700;
+}
+.btn-b {
+    background-color: #f8f9fa !important;
+    color: #999 !important;
+    border-bottom: 3px solid #eee;
+    font-weight: 600;
+}
+.sec-heading {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: #333;
+    text-align: center;
+    font-size: 1.5rem;
+}
+.form-control {
+    border: 1px solid #eee;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+.social-login {
+    display: flex;
+    gap: 15px;
+}
+.social-login button {
+    flex: 1;
+    border: 1px solid #eee;
+    background: #666;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+.social-login button i {
+    font-size: 1.1rem;
+}
+.social-login button:hover {
+    background-color: #f8f9fa;
+    color: #ff4d94;
+}
+.divider {
+    text-align: center;
+    color: #bbb;
+    font-size: 0.8rem;
+    font-weight: 600;
+    position: relative;
+}
+.btn-login {
+    width: 100%;
+    background-color: #ff4d94;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+.btn-login:hover {
+    background-color: #333;
+}
+.para-login {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #666;
+}
+.par-log {
+    color: #ff4d94;
+    font-weight: 700;
+    cursor: pointer;
+    margin-left: 5px;
+    text-decoration: underline;
+}
+.par-log:hover {
+    color: #333;
+}
+
+
+
+

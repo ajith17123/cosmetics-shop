@@ -1,0 +1,47 @@
+.navbar {
+    background-color: #ffffff;
+    padding: 15px 0;
+    transition: all 0.3s ease;
+    position: sticky;
+}
+.navbar-brand {
+    font-family: 'Playfair Display', serif; 
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #ff4d94 !important; 
+    letter-spacing: 1px;
+}
+.navbar-brand:hover {
+    color: #333 !important;
+}
+.nav-link {
+    color: #333;
+    font-weight: 500;
+    font-size: 1rem;
+    margin: 0 10px;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.nav-link i {
+    font-size: 1.1rem;
+    color: #ff4d94;
+}
+.nav-link:hover {
+    color: #ff4d94 !important;
+    transform: translateY(-2px);
+}
+.navbar-toggler {
+    border: none;
+}
+.navbar-toggler-icon {
+    filter: invert(48%) sepia(87%) saturate(2500%) hue-rotate(320deg) brightness(95%) contrast(105%);
+}
+
+@media (max-width: 768px) {
+    .nav-link {
+        justify-content: center;
+    }
+}
+

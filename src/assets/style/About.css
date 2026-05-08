@@ -1,0 +1,64 @@
+.about-sec1, .about-sec2 {
+    overflow-x: hidden;
+    background-color: #fff;
+    padding: 80px 0; 
+}
+.video-container {
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.5s ease;
+}
+.video-container:hover {
+    transform: scale(1.02); 
+}
+.about-video {
+    display: block;
+    height: 500px;
+    object-fit: cover;
+}
+.about-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 25px;
+    line-height: 1.2;
+    letter-spacing: 1px;
+}
+.about-para {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #4a4a4a;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+@media (max-width: 992px) {
+    .about-heading {
+        font-size: 2.2rem;
+    }
+    .about-video {
+        height: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-sec1, .about-sec2 {
+        padding: 40px 0;
+    }
+    .about-heading {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+    .about-para {
+        font-size: 0.95rem;
+        text-align: center;
+    }
+    .about-video {
+        height: 300px;
+    }
+}    
+
+
+
